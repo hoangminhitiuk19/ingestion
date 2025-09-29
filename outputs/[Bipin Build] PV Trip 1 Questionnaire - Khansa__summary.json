@@ -1,0 +1,48 @@
+{
+  "document": {
+    "name": "[Bipin Build] PV Trip 1 Questionnaire - Khansa_.docx",
+    "path": "D:\\WorkingSpace\\ingestion\\documents\\[Bipin Build] PV Trip 1 Questionnaire - Khansa_.docx",
+    "size_bytes": 440750,
+    "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  },
+  "processing": {
+    "approach": "Standard LlamaIndex",
+    "total_chunks": 3,
+    "avg_length": 2741.0,
+    "min_length": 587,
+    "max_length": 4078,
+    "total_characters": 8223,
+    "parser_type": "SentenceSplitter"
+  },
+  "qa_extraction": {
+    "total_qa_pairs": 51,
+    "chunks_with_qa": 3,
+    "extraction_enabled": true
+  },
+  "chunks": [
+    {
+      "id": 1,
+      "node_id": "a39747ef-4f2d-4143-809a-93cb59debe92",
+      "length": 3558,
+      "has_qa_structure": true,
+      "qa_pairs_count": 25,
+      "preview": "Interview Questionnaire\n\n\n\nIndian Families (0.75 - 2.5 Lakhs/Month)\n\nBackground\n\nWhat is your age, c..."
+    },
+    {
+      "id": 2,
+      "node_id": "e4a1d040-0297-4594-8d01-d82b6a71639b",
+      "length": 4078,
+      "has_qa_structure": true,
+      "qa_pairs_count": 23,
+      "preview": "Managing heat\n\nAppliances and Specifications\n\nUsed to have  water cooler, used for 2 years 2022-2024..."
+    },
+    {
+      "id": 3,
+      "node_id": "1b962245-64ea-443f-abd2-1ced08731efa",
+      "length": 587,
+      "has_qa_structure": true,
+      "qa_pairs_count": 3,
+      "preview": "Fan\n\n\n\nWinter (December – February)\n\n\n\nAC\n\n\n\nWater Cooler\n\n\n\nFan\n\n\n\n\n\n\n\nPurchase Decision\n\n\n\nWhich f..."
+    }
+  ]
+}

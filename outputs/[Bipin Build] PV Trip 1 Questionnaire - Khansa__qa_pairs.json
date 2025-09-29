@@ -1,0 +1,243 @@
+{
+  "document": {
+    "name": "[Bipin Build] PV Trip 1 Questionnaire - Khansa_.docx",
+    "path": "D:\\WorkingSpace\\ingestion\\documents\\[Bipin Build] PV Trip 1 Questionnaire - Khansa_.docx",
+    "size_bytes": 440750,
+    "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  },
+  "extraction_summary": {
+    "total_qa_pairs": 51,
+    "chunks_with_qa": 3,
+    "extraction_enabled": true
+  },
+  "qa_results": [
+    {
+      "chunk_id": "chunk_1",
+      "node_id": "a39747ef-4f2d-4143-809a-93cb59debe92",
+      "has_table_structure": true,
+      "qa_pairs": [
+        {
+          "question": "What is your age, city you’re from, and what do you do right now for a living?",
+          "answer": "Khansa, 26 years old, from Mumbai (Vikroli). She is working in Bhatia Shipping in HR. She was born and brought up in Mumbai."
+        },
+        {
+          "question": "Can you tell us a bit more about your family?",
+          "answer": "Married 8 years, staying with her husband and 6-year-old son. Husband works in HR as an assistant manager. They live on rent. Her parents live in Vikroli; her father is a mechanical engineer. She has a sister who is a graduate and not working. Her parents own their house."
+        },
+        {
+          "question": "How many siblings do you have?",
+          "answer": "One sister (a graduate who is not working)."
+        },
+        {
+          "question": "How are your parents doing?",
+          "answer": "Her parents live in Vikroli. Her father is a mechanical engineer. Her parents own their house."
+        },
+        {
+          "question": "Who lives in this home with you?",
+          "answer": "She lives in the rented single-room apartment with her husband and their 6-year-old son."
+        },
+        {
+          "question": "What is your monthly household income, and how much is your electricity bill?",
+          "answer": "Khansa earns ₹20,000 in hand and her husband earns ₹30,000 in hand, so total in-hand household income is about ₹50,000. Rent is ₹7,000. Electricity bill is around ₹1,300. Other expenses include their son's school fees and groceries."
+        },
+        {
+          "question": "Do you guys own your own home? Where is your happy place in your home, and why?",
+          "answer": "They do not own their home; they live on rent. Her happy place is sitting near the window; she likes to sit there (usually on Sundays) but doesn't get the time to do so during the week. They live in a single-room apartment."
+        },
+        {
+          "question": "What were the last 3 items you bought for your home?",
+          "answer": "In the last year they bought an air fryer (due to stomach issues and surgery) and a food processor (because she cannot knead dough). They recently bought an AC. Additionally, last year she bought an iPhone 15 (an aspirational purchase)."
+        },
+        {
+          "question": "What are the most important things or aspects of your life?",
+          "answer": "Family and the future/security of their son are most important. They prioritize giving their son a better, secure life with good schooling and education."
+        },
+        {
+          "question": "How do you see the future for you and your family?",
+          "answer": "They hope to move to a better place to stay and buy a house. They want a secure and better future for their son, including good schooling and education."
+        },
+        {
+          "question": "What do you hope to achieve in the next 10 years, or over the long term?",
+          "answer": "Buy a house and provide a better, more secure life for their son with good education."
+        },
+        {
+          "question": "What is your view on the rising temperatures that Indian cities are facing and how does this impact you?",
+          "answer": "Rising temperatures have been impactful for them: they experienced very heated and humid conditions while living on the top floor, which was particularly hard after she went through two big surgeries and had many medical issues. The heat made the situation unbearable and the fan did not help, which led them to buy an AC."
+        },
+        {
+          "question": "Have your family done anything to manage the heat in the last few years or for the upcoming summer?",
+          "answer": "Yes. In the last few years they bought an AC (recently) because the fan was not helping during very heated and humid conditions, especially when she was recovering from surgeries. They also use fans, but the AC was purchased to manage severe heat."
+        },
+        {
+          "question": "Can you tell us more about the equipment you use to manage the heat?",
+          "answer": "They have an AC (bought recently due to medical necessity) and they use fans. The fan was not effective enough when she was a patient and the top-floor apartment was very hot and humid, so they had to buy the AC."
+        },
+        {
+          "question": "What combination of AC, fan, and water cooler do you have at home?",
+          "answer": "They have an AC and fans. No water cooler is mentioned."
+        },
+        {
+          "question": "Can you share more about the specifications of your cooling equipment?",
+          "answer": "No answer provided"
+        },
+        {
+          "question": "How do you use your cooling equipment?",
+          "answer": "They used fans initially, but the fan was insufficient. The AC is used when the heat is unbearable, particularly during recovery from surgeries and in very hot, humid conditions."
+        },
+        {
+          "question": "Can you share more on when you made the purchase and how you made the decision to buy?",
+          "answer": "The AC was purchased recently because she had undergone two major surgeries and the top-floor apartment was very heated and humid; the fan was not helping and the situation became unbearable, prompting the purchase. The air fryer was bought last year due to stomach issues and surgery; the food processor was bought because she cannot knead dough; the iPhone 15 was an aspirational purchase made last year."
+        },
+        {
+          "question": "How did you decide what product to get (can you share more on your buying journey)?",
+          "answer": "The decision to buy the AC was driven by medical necessity and immediate need: heat and humidity made recovery unbearable and the fan was ineffective. No further details about brand, model comparison, or shopping process were provided."
+        },
+        {
+          "question": "Does your electricity bill change significantly during the summer months? Does it bother you?",
+          "answer": "No answer provided"
+        },
+        {
+          "question": "What is your general electricity bill between summer months and non-summer months?",
+          "answer": "Their electricity bill is around ₹1,300 (no separate breakdown provided for summer vs. non-summer months)."
+        },
+        {
+          "question": "What do you not like about your cooling equipment? What are you not satisfied about?",
+          "answer": "The main dissatisfaction is that the fan was not helping—it was ineffective in very hot and humid conditions, especially when she was recovering from surgeries."
+        },
+        {
+          "question": "Have you thought of doing anything to improve the living conditions during the summer heat?",
+          "answer": "No answer provided"
+        },
+        {
+          "question": "What is causing the inertia from taking action to improve it?",
+          "answer": "No answer provided"
+        },
+        {
+          "question": "If you had a magic wand, what would you do differently to change the living situation you have today to manage the heat better?",
+          "answer": "No answer provided"
+        }
+      ],
+      "original_content": "Interview Questionnaire\n\n\n\nIndian Families (0.75 - 2.5 Lakhs/Month)\n\nBackground\n\nWhat is your age, city you’re from & what do you do right now for a living?\n\nCan you tell us a bit more about your family?\n\nHow many siblings do you have\n\nHow are your parents doing\n\nWho lives in this home with you?\n\n(If they are open to share) What is your monthly household income, or how much of your household income is spent on electricity bill, how much is your electricity bill?\n\n\n\nFamily structure \n\nKhansa - mumbai vikroli \n\n26 years old and working in bhatia shipping, HR \n\nBorn and brought up in Mumbai \n\nMarried 8 years, staying with husband and 6 year old son - Husband is also in HR - assistant manager. \n\nLiving on rent with the husband\n\nParents in vikroli. Father is mechanical engineer. Sister is a graduate, not working\n\nParents own their house.\n\n\n\nIncome + Electricity bill\n\nKhansa earns 20k + husband 30k - total inhand income\n\nRent: 7k \n\nElectricity - 1.3k \n\nOther expenses - sons school fee + grocery\n\nGeneral Challenges & Aspirations\n\n\n\nDo you guys own your own home? Where is your happy place in your home, and why?\n\nWhat were the last 3 items you bought for your home?\n\nWhat are the most important things/aspects of your life? \n\nHow do you see the future for you and your family?\n\nWhat do you hope to achieve in the next 10 years, or over the long-term\n\nImportant things at home \n\nLove to sit near the window - but dont get the time to do so. Do that on sundays - otherwise dont get time. \n\nSingle room apartment \n\n\n\nLast 3 buys for the house \n\nLast year bought air fryer because stomach issues led to it, restrictive eating. Had to undergo surgery\n\nFood processor - because cant knead dough \n\nRecently bought the AC \n\nLast year also bought an iPhone - 15 - ASPIRATIONAL purchase \n\n\n\nVision for the future \n\nBetter place to stay, buy a house \n\nFor the son - great future, secure. Better life than us. School and education. \n\nManaging the Summer Heat\n\nWhat is your view on the rising temperatures that Indian cities are facing / how does this impact you? (e.g. To get a sense of emotive impact, maybe it's because kids struggling to wake up = bad future, maybe it's just lesser work get done etc etc)\n\nHave/Will your family done anything to managing the heat\n\nIn the last few years\n\nFor the upcoming summer\n\n\n\nIf yes (See Annex 1):\n\nCan you tell us more about the equipment you use to manage the heat?\n\nWhat combination of AC/Fan/Water cooler do you have at home\n\nCan you share more about the specifications of your cooling equipment? \n\nHow do you use them \n\nCan you share more on when you made the purchase, and how you made the the decision to buy\n\nHow did you decide what product to get (Can you share more on your buying journey?)\n\nDoes your electricity bill change significantly during the summer months? Does it bother you?\n\nWhat is your general electricity bill between:\n\nSummer months\n\nNon-summer months\n\nWhat do you not like about your cooling equipment? What are you not satisfied about?\n\n\n\nIf no:\n\n\nHave you thought of doing anything to improve the living conditions during the summer heat? \n\nWhat is causing the inertia from taking action to improve it?\n\n\n\nBoth respondence:\n\nMagic wand - If you had a magic wand, what would you do differently to change the living situation you have today to manage the heat better\n\n \n\nImpact of heat \n\nWent through two big surgeries. Many medical issues adn they stay on the top floor. Very heated and humid - the fan was not helping. \n\nBecause she was a patient and got unbearable, they had to buy the AC."
+    },
+    {
+      "chunk_id": "chunk_2",
+      "node_id": "e4a1d040-0297-4594-8d01-d82b6a71639b",
+      "has_table_structure": true,
+      "qa_pairs": [
+        {
+          "question": "What cooling devices did you use previously and when?",
+          "answer": "Used to have a water cooler, used for 2 years (2022-2024) and then switched to an AC."
+        },
+        {
+          "question": "What AC do you have (type and capacity)?",
+          "answer": "1.5 Ton AC — Daikin."
+        },
+        {
+          "question": "How much did you buy the AC for?",
+          "answer": "Bought it for 36k."
+        },
+        {
+          "question": "How was the AC purchase paid for?",
+          "answer": "Upfront cash — brother in law paid for it, and they have to pay him back."
+        },
+        {
+          "question": "When was the AC bought and how long have you had it?",
+          "answer": "Bought at the end of November; have had it for 2-3 months."
+        },
+        {
+          "question": "How do you use the AC (usage pattern / hours)?",
+          "answer": "At night it's used starting around 11:30pm for 3-4 hours; they may switch it on again at 4am if it's too hot. During the day they use it in the afternoon around 4pm-5pm."
+        },
+        {
+          "question": "How did the AC affect your electricity bill?",
+          "answer": "Electricity bill without AC was 1k; now it is 1.3k."
+        },
+        {
+          "question": "What is the main pain point or 'magic wand' you wish for regarding cooling?",
+          "answer": "The room is 10ft long and the 1.5 ton AC doesn't cool it well; they need a partition to retain the cold. Also wearing breathable clothes would make them more comfortable (she wears a hijab)."
+        },
+        {
+          "question": "Can you share the breakdown of your monthly expenses?",
+          "answer": "No answer provided"
+        },
+        {
+          "question": "Who makes the decision when it comes to making common household product purchases?",
+          "answer": "The brand was influenced by family: brother-in-law has a Daikin and that influenced the choice. She and her husband went to check out ACs together. Family influence (brother-in-law) and joint checking with husband determined the purchase."
+        },
+        {
+          "question": "When was the last time you replaced a big appliance, what made you switch, and did it take long to consider?",
+          "answer": "They replaced a water cooler (used 2022-2024) and switched to an AC (bought end of November). The switch was to the AC; explicit consideration time is not provided beyond the timeline given."
+        },
+        {
+          "question": "What were your last three big purchases, what was the motivation for each, and how long did you consider them?",
+          "answer": "Known purchases: 1) AC (bought ~Nov end for better cooling) — motivating factor was need for improved cooling; 2) Water cooler (used 2022-2024) — prior cooling solution; 3) No clear information provided about a third big purchase. Time taken to consider each is not fully specified."
+        },
+        {
+          "question": "Can you walk me through how you decided what and where to purchase the AC?",
+          "answer": "The brand choice was influenced by family ownership of a Daikin. She and her husband visited showrooms to check ACs. Other brands like General and Mitsubishi were considered good but were too expensive and viewed as not for the middle class."
+        },
+        {
+          "question": "Have you used installment plans / EMI before?",
+          "answer": "Yes. They have used EMI for purchases."
+        },
+        {
+          "question": "What did you use EMI on, and how much did you use?",
+          "answer": "EMIs were used on electric appliances. The exact amounts are not specified."
+        },
+        {
+          "question": "How often do you use such payment plans and why?",
+          "answer": "They use EMIs because they don't have savings or backup options; a lot of savings was spent on health bills. Both earn and spend but lack financial backup, so they rely on EMIs for purchases. Frequency of use is not specified."
+        },
+        {
+          "question": "What is the next purchase you are considering and why?",
+          "answer": "No immediate plans, but the washing machine is giving issues so they will have to buy that."
+        },
+        {
+          "question": "Have you heard of solar panels and what is your understanding and perception of them?",
+          "answer": "She is aware of solar panels but does not know anyone personally who has installed them. She knows street lights use solar panels. With the heat and sun she can imagine using them, but because they rent and don't have space in Mumbai she wouldn't go for it now."
+        },
+        {
+          "question": "Do you know anyone who has installed solar panels?",
+          "answer": "No one she knows uses it."
+        },
+        {
+          "question": "If you didn't have to pay for electricity to use an AC, how much more would you be willing to pay up front for a system (e.g., solar) on top of the current price?",
+          "answer": "If she owned her own apartment, she would want it and it wouldn't be only about money — she'd want quality and a better long-term deal. They would pay 2x–3x if they had no issues spending the money. Paying around 70–75k is comfortable, but 90k is too high."
+        },
+        {
+          "question": "What social media do you use and what do you watch / which influencers do you follow?",
+          "answer": "Spends most time on Instagram and enjoys lifestyle videos, grooming videos, cooking, and poetry."
+        },
+        {
+          "question": "Given two options — Option 1: AC of the same price that halves your electricity bill forever; Option 2: AC that is 70% more expensive, but you don’t have to pay electricity bills forever — which do you prefer?",
+          "answer": "Would go with the more expensive option that comes with free electricity (Option 2)."
+        },
+        {
+          "question": "How many ACs, fans, and water coolers do you own?",
+          "answer": "ACs: 1 (the Daikin 1.5 ton). Water cooler: they used to have one (2022-2024) and then switched to the AC. Number of fans is not provided."
+        }
+      ],
+      "original_content": "Managing heat\n\nAppliances and Specifications\n\nUsed to have  water cooler, used for 2 years 2022-2024 and then switched to AC\n\n1.5 Ton AC - daikin \n\nBought it for 36k \n\nUpfront cash - brother in law paid for it, and they have to pay him\n\nUsage pattern\n\n2-3 months since they have it \n\nAt night its used constantly 11:30pm, working for 3-4hours. Switch it on again at 4am if its too hot. Because \n\nDuring the day - use it afternoon, around 4pm - 5pm\n\nElectricity bill impact \n\nBill without AC was 1k now is 1.3k \n\nWhat is the pain point / magic wand \n\n10ft long room - we have a 1.5ton, it doesnt cool as well. We need a partition so that we can retain the cold \n\nBreathable clothes to get more comfortable (reference - she wears hijab)\n\nOn Spending \n\nCan you share with us the breakdown of your monthly expenses\n\nCan you share who makes the decision when it comes to making common household products?\n\nWhen was the last time you replaced a big item/appliance? What made you switch the appliance and did it take long for you to consider?\n\nWhat were your last 3 big purchases and what was the motivation? How long did it take for you to consider it?\n\nCan you walk me through how you decided what and where to purchase?\n\nHave you used Installment plans/ EMI before\n\nWhat did you use it on, and how much?\n\nHow often do you use such payment plans? and why?\n\nWhat is the next purchase you are considering? Why?\n\n\n\nDecisionmaker\n\n Bought the AC in Nov end \n\nBrand was decided because family (brother in law) has a Daikin as well \n\nHave heard of other brands, went to check out ACs with her husband - o general and Mitsubishi are good but were too expensive and not for Middle class\n\n\n\nFinancing \n\nHave used EMI - we both earn and spend but we dont have back up options / other wealth  \n\nWe use EMIs because we dont have savings - a lot of it was spent on health bills\n\nElectric appliances have been purchased with it. \n\n\n\nWhat is your next big buy?\n\nNo such plans but washing machine is giving issues so will have to buy that \n\nOn Solar \n\nHave you heard of solar-panels? If yes,\n\nwhat is your understanding and perception of them\n\nDo you know anyone who has installed it\n\nIf you don’t have to pay for electricity to use an AC, how much more are you willing to pay on top of the current price\n\nSolar understanding\n\nNo one she knows uses it but is aware of it \n\nKnow that street lights use solar panel \n\nWith the heat and sun can imagine using them - but they dont have enough space because rented space - so wouldn’t go for it\n\nMumbai doesnt have space for Solar \n\n\n\nOpex vs Capex \n\nIf it works in my house / have my own apartment - surely will want it \n\nIt wont be about money - better option, and better deal in the long term. We would just want quality. \n\nThey would pay 2x-3x - if they dont have issues spending the money. 70-75k is comfortable but 90k is too high\n\nLifestyle\n\nMedia Consumption: What social media do you use? What do you watch and which influencers do you follow? \n\nSpends most time on Instagram\n\nEnjoys lifestyle videos, grooming videos and cooking and poetry \n\nOn Incentive\n\nIf you had the following two scenarios, which do you feel resonates more with you:\n\nOption 1: AC of the same price that halves your electricity bill forever\n\nOption 2: AC that is 70% more expensive, but you don’t have to pay electricity bills forever\n\n\nWill go with expensive but with free electricity \n\n\n\n\n\n\n\nAnnex A:\n\nDetails of Current Cooling Device Ownership\n\nDevices owned\n\n#\n\nNo. of ACs\n\n\n\nNo. of Fans\n\n\n\nNo. of Water Coolers\n\n\n\n\n\n\n\nSystem Capacity\n\nSpecification\n\nAC Type & System Capacity (e.g. Tonnage, Window AC, Split AC, Inverter AC)\n\n\n\nWater Cooler Capacity\n\n\n\nFan Type/Size (Standing, Wall, Ceiling)\n\n\n\n\n\n\n\nProduct Age\n\n Years\n\nAC\n\n\n\nWater Cooler\n\n\n\nFan\n\n\n\n\n\n\n\nUsage Pattern\n\nHours\n\nHow many hours do you turn on your cooling devices for each season:\n\n \n\nSummer (March – May)\n\n\n\nAC\n\n\n\nWater Cooler\n\n\n\nFan\n\n\n\nAutumn/Spring (June – August; September – November)\n\n\n\nAC\n\n\n\nWater Cooler\n\n\n\nFan\n\n\n\nWinter (December – February)\n\n\n\nAC\n\n\n\nWater Cooler\n\n\n\nFan\n\n\n\n\n\n\n\nPurchase Decision"
+    },
+    {
+      "chunk_id": "chunk_3",
+      "node_id": "1b962245-64ea-443f-abd2-1ced08731efa",
+      "has_table_structure": true,
+      "qa_pairs": [
+        {
+          "question": "Which factors influenced your decision to purchase your current AC? (Select all that apply)",
+          "answer": "No answer provided"
+        },
+        {
+          "question": "How satisfied are you with your current AC's performance?",
+          "answer": "No answer provided"
+        },
+        {
+          "question": "Would you recommend your current AC brand to others?",
+          "answer": "No answer provided"
+        }
+      ],
+      "original_content": "Fan\n\n\n\nWinter (December – February)\n\n\n\nAC\n\n\n\nWater Cooler\n\n\n\nFan\n\n\n\n\n\n\n\nPurchase Decision\n\n\n\nWhich factors influenced your decision to purchase your current AC? (Select all that apply) \n\nPrice\n\nBrand Reputation\n\nEnergy Efficiency Rating\n\nFeatures (e.g., smart connectivity, air purification)\n\nAfter-Sales Service\n\nRecommendations from Friends/Family\n\nOther: __________\n\n\n\n\n\nSatisfaction Levels:\n\nHow satisfied are you with your current AC's performance? \n\nVery Satisfied\n\nSatisfied\n\nNeutral\n\nDissatisfied\n\nVery Dissatisfied\n\nWould you recommend your current AC brand to others? \n\nYes\n\nNo"
+    }
+  ]
+}

@@ -1,0 +1,500 @@
+Document: [Bipin Build] PV Trip 1 Questionnaire - Khansa_.docx
+File type: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+File size: 440,750 bytes
+Processing approach: Standard LlamaIndex
+Total chunks: 3
+Total Q&A pairs: 51
+==================================================
+
+CHUNK 1
+Length: 3558 characters
+Node ID: a39747ef-4f2d-4143-809a-93cb59debe92
+Content:
+Interview Questionnaire
+
+
+
+Indian Families (0.75 - 2.5 Lakhs/Month)
+
+Background
+
+What is your age, city you’re from & what do you do right now for a living?
+
+Can you tell us a bit more about your family?
+
+How many siblings do you have
+
+How are your parents doing
+
+Who lives in this home with you?
+
+(If they are open to share) What is your monthly household income, or how much of your household income is spent on electricity bill, how much is your electricity bill?
+
+
+
+Family structure 
+
+Khansa - mumbai vikroli 
+
+26 years old and working in bhatia shipping, HR 
+
+Born and brought up in Mumbai 
+
+Married 8 years, staying with husband and 6 year old son - Husband is also in HR - assistant manager. 
+
+Living on rent with the husband
+
+Parents in vikroli. Father is mechanical engineer. Sister is a graduate, not working
+
+Parents own their house.
+
+
+
+Income + Electricity bill
+
+Khansa earns 20k + husband 30k - total inhand income
+
+Rent: 7k 
+
+Electricity - 1.3k 
+
+Other expenses - sons school fee + grocery
+
+General Challenges & Aspirations
+
+
+
+Do you guys own your own home? Where is your happy place in your home, and why?
+
+What were the last 3 items you bought for your home?
+
+What are the most important things/aspects of your life? 
+
+How do you see the future for you and your family?
+
+What do you hope to achieve in the next 10 years, or over the long-term
+
+Important things at home 
+
+Love to sit near the window - but dont get the time to do so. Do that on sundays - otherwise dont get time. 
+
+Single room apartment 
+
+
+
+Last 3 buys for the house 
+
+Last year bought air fryer because stomach issues led to it, restrictive eating. Had to undergo surgery
+
+Food processor - because cant knead dough 
+
+Recently bought the AC 
+
+Last year also bought an iPhone - 15 - ASPIRATIONAL purchase 
+
+
+
+Vision for the future 
+
+Better place to stay, buy a house 
+
+For the son - great future, secure. Better life than us. School and education. 
+
+Managing the Summer Heat
+
+What is your view on the rising temperatures that Indian cities are facing / how does this impact you? (e.g. To get a sense of emotive impact, maybe it's because kids struggling to wake up = bad future, maybe it's just lesser work get done etc etc)
+
+Have/Will your family done anything to managing the heat
+
+In the last few years
+
+For the upcoming summer
+
+
+
+If yes (See Annex 1):
+
+Can you tell us more about the equipment you use to manage the heat?
+
+What combination of AC/Fan/Water cooler do you have at home
+
+Can you share more about the specifications of your cooling equipment? 
+
+How do you use them 
+
+Can you share more on when you made the purchase, and how you made the the decision to buy
+
+How did you decide what product to get (Can you share more on your buying journey?)
+
+Does your electricity bill change significantly during the summer months? Does it bother you?
+
+What is your general electricity bill between:
+
+Summer months
+
+Non-summer months
+
+What do you not like about your cooling equipment? What are you not satisfied about?
+
+
+
+If no:
+
+
+Have you thought of doing anything to improve the living conditions during the summer heat? 
+
+What is causing the inertia from taking action to improve it?
+
+
+
+Both respondence:
+
+Magic wand - If you had a magic wand, what would you do differently to change the living situation you have today to manage the heat better
+
+ 
+
+Impact of heat 
+
+Went through two big surgeries. Many medical issues adn they stay on the top floor. Very heated and humid - the fan was not helping. 
+
+Because she was a patient and got unbearable, they had to buy the AC.
+Metadata: {'file_name': '[Bipin Build] PV Trip 1 Questionnaire - Khansa_.docx', 'file_path': 'D:\\WorkingSpace\\ingestion\\documents\\[Bipin Build] PV Trip 1 Questionnaire - Khansa_.docx', 'file_type': 'application/vnd.openxmlformats-officedocument.wordprocessingml.document', 'file_size': 440750, 'creation_date': '2025-08-26', 'last_modified_date': '2025-08-26'}
+--------------------------------------------------
+
+CHUNK 2
+Length: 4078 characters
+Node ID: e4a1d040-0297-4594-8d01-d82b6a71639b
+Content:
+Managing heat
+
+Appliances and Specifications
+
+Used to have  water cooler, used for 2 years 2022-2024 and then switched to AC
+
+1.5 Ton AC - daikin 
+
+Bought it for 36k 
+
+Upfront cash - brother in law paid for it, and they have to pay him
+
+Usage pattern
+
+2-3 months since they have it 
+
+At night its used constantly 11:30pm, working for 3-4hours. Switch it on again at 4am if its too hot. Because 
+
+During the day - use it afternoon, around 4pm - 5pm
+
+Electricity bill impact 
+
+Bill without AC was 1k now is 1.3k 
+
+What is the pain point / magic wand 
+
+10ft long room - we have a 1.5ton, it doesnt cool as well. We need a partition so that we can retain the cold 
+
+Breathable clothes to get more comfortable (reference - she wears hijab)
+
+On Spending 
+
+Can you share with us the breakdown of your monthly expenses
+
+Can you share who makes the decision when it comes to making common household products?
+
+When was the last time you replaced a big item/appliance? What made you switch the appliance and did it take long for you to consider?
+
+What were your last 3 big purchases and what was the motivation? How long did it take for you to consider it?
+
+Can you walk me through how you decided what and where to purchase?
+
+Have you used Installment plans/ EMI before
+
+What did you use it on, and how much?
+
+How often do you use such payment plans? and why?
+
+What is the next purchase you are considering? Why?
+
+
+
+Decisionmaker
+
+ Bought the AC in Nov end 
+
+Brand was decided because family (brother in law) has a Daikin as well 
+
+Have heard of other brands, went to check out ACs with her husband - o general and Mitsubishi are good but were too expensive and not for Middle class
+
+
+
+Financing 
+
+Have used EMI - we both earn and spend but we dont have back up options / other wealth  
+
+We use EMIs because we dont have savings - a lot of it was spent on health bills
+
+Electric appliances have been purchased with it. 
+
+
+
+What is your next big buy?
+
+No such plans but washing machine is giving issues so will have to buy that 
+
+On Solar 
+
+Have you heard of solar-panels? If yes,
+
+what is your understanding and perception of them
+
+Do you know anyone who has installed it
+
+If you don’t have to pay for electricity to use an AC, how much more are you willing to pay on top of the current price
+
+Solar understanding
+
+No one she knows uses it but is aware of it 
+
+Know that street lights use solar panel 
+
+With the heat and sun can imagine using them - but they dont have enough space because rented space - so wouldn’t go for it
+
+Mumbai doesnt have space for Solar 
+
+
+
+Opex vs Capex 
+
+If it works in my house / have my own apartment - surely will want it 
+
+It wont be about money - better option, and better deal in the long term. We would just want quality. 
+
+They would pay 2x-3x - if they dont have issues spending the money. 70-75k is comfortable but 90k is too high
+
+Lifestyle
+
+Media Consumption: What social media do you use? What do you watch and which influencers do you follow? 
+
+Spends most time on Instagram
+
+Enjoys lifestyle videos, grooming videos and cooking and poetry 
+
+On Incentive
+
+If you had the following two scenarios, which do you feel resonates more with you:
+
+Option 1: AC of the same price that halves your electricity bill forever
+
+Option 2: AC that is 70% more expensive, but you don’t have to pay electricity bills forever
+
+
+Will go with expensive but with free electricity 
+
+
+
+
+
+
+
+Annex A:
+
+Details of Current Cooling Device Ownership
+
+Devices owned
+
+#
+
+No. of ACs
+
+
+
+No. of Fans
+
+
+
+No. of Water Coolers
+
+
+
+
+
+
+
+System Capacity
+
+Specification
+
+AC Type & System Capacity (e.g. Tonnage, Window AC, Split AC, Inverter AC)
+
+
+
+Water Cooler Capacity
+
+
+
+Fan Type/Size (Standing, Wall, Ceiling)
+
+
+
+
+
+
+
+Product Age
+
+ Years
+
+AC
+
+
+
+Water Cooler
+
+
+
+Fan
+
+
+
+
+
+
+
+Usage Pattern
+
+Hours
+
+How many hours do you turn on your cooling devices for each season:
+
+ 
+
+Summer (March – May)
+
+
+
+AC
+
+
+
+Water Cooler
+
+
+
+Fan
+
+
+
+Autumn/Spring (June – August; September – November)
+
+
+
+AC
+
+
+
+Water Cooler
+
+
+
+Fan
+
+
+
+Winter (December – February)
+
+
+
+AC
+
+
+
+Water Cooler
+
+
+
+Fan
+
+
+
+
+
+
+
+Purchase Decision
+Metadata: {'file_name': '[Bipin Build] PV Trip 1 Questionnaire - Khansa_.docx', 'file_path': 'D:\\WorkingSpace\\ingestion\\documents\\[Bipin Build] PV Trip 1 Questionnaire - Khansa_.docx', 'file_type': 'application/vnd.openxmlformats-officedocument.wordprocessingml.document', 'file_size': 440750, 'creation_date': '2025-08-26', 'last_modified_date': '2025-08-26'}
+--------------------------------------------------
+
+CHUNK 3
+Length: 587 characters
+Node ID: 1b962245-64ea-443f-abd2-1ced08731efa
+Content:
+Fan
+
+
+
+Winter (December – February)
+
+
+
+AC
+
+
+
+Water Cooler
+
+
+
+Fan
+
+
+
+
+
+
+
+Purchase Decision
+
+
+
+Which factors influenced your decision to purchase your current AC? (Select all that apply) 
+
+Price
+
+Brand Reputation
+
+Energy Efficiency Rating
+
+Features (e.g., smart connectivity, air purification)
+
+After-Sales Service
+
+Recommendations from Friends/Family
+
+Other: __________
+
+
+
+
+
+Satisfaction Levels:
+
+How satisfied are you with your current AC's performance? 
+
+Very Satisfied
+
+Satisfied
+
+Neutral
+
+Dissatisfied
+
+Very Dissatisfied
+
+Would you recommend your current AC brand to others? 
+
+Yes
+
+No
+Metadata: {'file_name': '[Bipin Build] PV Trip 1 Questionnaire - Khansa_.docx', 'file_path': 'D:\\WorkingSpace\\ingestion\\documents\\[Bipin Build] PV Trip 1 Questionnaire - Khansa_.docx', 'file_type': 'application/vnd.openxmlformats-officedocument.wordprocessingml.document', 'file_size': 440750, 'creation_date': '2025-08-26', 'last_modified_date': '2025-08-26'}
+--------------------------------------------------
+
